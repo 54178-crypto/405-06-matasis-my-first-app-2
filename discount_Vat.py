@@ -20,3 +20,5 @@ if st.button("คำนวณราคาสุทธิ"):
     st.write(f"ส่วนลดที่ได้รับ: {discount_amount:,.2f} บาท")
     st.write(f"ภาษีมูลค่าเพิ่ม (VAT 7%): {vat:,.2f} บาท")
     st.success(f"ราคาสุทธิที่ต้องจ่าย: {net_price:,.2f} บาท")
+    st.divider()
+    st.write("เมธาสิทธิ์ ปานมีทรัพย์ เลขที่ 6 ม.4/5")
